@@ -1,0 +1,13 @@
+{
+  "itemGroup.backrooms": "Example Mod Tab",
+  "block.backrooms.example_block": "Example Block",
+  "item.backrooms.example_item": "Example Item",
+
+  "backrooms.configuration.title": "Backrooms Configs",
+  "backrooms.configuration.section.backrooms.common.toml": "Backrooms Configs",
+  "backrooms.configuration.section.backrooms.common.toml.title": "Backrooms Configs",
+  "backrooms.configuration.items": "Item List",
+  "backrooms.configuration.logDirtBlock": "Log Dirt Block",
+  "backrooms.configuration.magicNumberIntroduction": "Magic Number Text",
+  "backrooms.configuration.magicNumber": "Magic Number"
+}
